@@ -1,2 +1,6 @@
 #12/14/2026 - HTPasswd.Access
 52.176.140.211
+#12/15/2026 - PTZOptics.PT30X.param.Authentication.Bypass
+172.236.233.65 
+#12/15/2026 - Gh0st.Rat.Botnet
+66.240.205.34 
