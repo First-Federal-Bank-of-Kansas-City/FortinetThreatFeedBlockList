@@ -6,3 +6,5 @@
 66.240.205.34 
 #12/15/2026 - Spring.Boot.Actuator.Unauthorized.Access
 52.252.244.5 
+#12/15/2026 - PTZOptics.PT30X.param.Authentication.Bypass
+198.74.57.47 
