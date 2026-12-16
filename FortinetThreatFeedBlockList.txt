@@ -8,3 +8,9 @@
 52.252.244.5 
 #12/15/2026 - PTZOptics.PT30X.param.Authentication.Bypass
 198.74.57.47 
+#12/16/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+20.42.60.42 
+#12/16/2026 - Bladabindi.Botnet
+172.105.101.69 
+#12/16/2026 - Spring.Boot.Actuator.Unauthorized.Access
+52.159.140.50 
