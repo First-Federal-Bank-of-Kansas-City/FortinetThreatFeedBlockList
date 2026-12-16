@@ -14,3 +14,25 @@
 172.105.101.69 
 #12/16/2026 - Spring.Boot.Actuator.Unauthorized.Access
 52.159.140.50 
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+195.178.110.106
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+195.178.110.18        
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+70.60.95.50
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+143.198.94.155
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+168.144.136.115
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+167.99.71.153
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+142.93.187.249
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+199.127.248.172
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+65.108.140.111
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+51.194.112.237
+#12/16/2026 - ARTEX and NemesIIS Associated IOCs
+79.133.42.141
