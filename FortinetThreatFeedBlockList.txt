@@ -36,3 +36,5 @@
 51.194.112.237
 #12/16/2026 - ARTEX and NemesIIS Associated IOCs
 79.133.42.141
+#12/17/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+52.248.43.19 
