@@ -44,3 +44,5 @@
 134.122.19.109 
 #12/18/2026 - HTPasswd.Access
 4.149.238.204 
+#12/18/2026 - HTPasswd.Access & Spring.Boot.Actuator.Unauthorized.Access
+74.249.191.237 
