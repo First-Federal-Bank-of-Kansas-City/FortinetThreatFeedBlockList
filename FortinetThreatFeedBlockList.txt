@@ -50,5 +50,9 @@
 172.206.227.239 
 #12/19/2026 - HTPasswd.Access & Spring.Boot.Actuator.Unauthorized.Access
 20.169.114.135 
-#12/19/2026MS - Exchange.Server.Autodiscover.Remote.Code.Execution
+#12/19/2026 - MS Exchange.Server.Autodiscover.Remote.Code.Execution
 4.150.203.36 
+#12/21/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
+4.150.200.23 
+#12/21/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
+40.119.27.187 
