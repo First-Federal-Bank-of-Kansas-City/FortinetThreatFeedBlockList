@@ -58,3 +58,5 @@
 40.119.27.187 
 #12/21/2026 - Spring.Boot.Actuator.Unauthorized.Access
 68.154.116.116 
+#12/21/2026 - HTPasswd.Access
+68.154.116.116
