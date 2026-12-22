@@ -60,3 +60,7 @@
 68.154.116.116 
 #12/21/2026 - HTPasswd.Access
 68.154.116.116
+#12/22/2026 - backdoor: SystemBC.Botnet
+159.65.182.163 
+#12/22/2026 - HTPasswd.Access
+135.119.23.149 
