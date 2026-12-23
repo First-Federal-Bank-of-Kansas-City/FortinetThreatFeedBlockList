@@ -70,3 +70,5 @@
 178.205.100.142
 #12/23/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
 20.14.88.130 
+#12/23/2026 - backdoor: Backdoor.Chise
+104.152.52.204 
