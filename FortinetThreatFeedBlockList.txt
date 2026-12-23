@@ -66,3 +66,5 @@
 135.119.23.149 
 #12/23/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
 4.150.203.30 
+#12/23/2026 - Impersonating "HSBC Advising Service
+178.205.100.142
