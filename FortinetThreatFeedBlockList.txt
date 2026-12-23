@@ -64,3 +64,5 @@
 159.65.182.163 
 #12/22/2026 - HTPasswd.Access
 135.119.23.149 
+#12/23/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+4.150.203.30 
