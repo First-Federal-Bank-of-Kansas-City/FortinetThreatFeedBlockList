@@ -72,3 +72,5 @@
 20.14.88.130 
 #12/23/2026 - backdoor: Backdoor.Chise
 104.152.52.204 
+#12/24/2026 - MS.NET.Framework.CVE-2026-142748.Remote.Code.Execution
+209.222.98.192 
