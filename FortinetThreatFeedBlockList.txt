@@ -74,3 +74,5 @@
 104.152.52.204 
 #12/24/2026 - MS.NET.Framework.CVE-2026-142748.Remote.Code.Execution
 209.222.98.192 
+#12/24/2026 - Citrix.NetScaler.ADC.Gateway.startwebview.Out-of-Bounds.Read
+143.198.68.20 
