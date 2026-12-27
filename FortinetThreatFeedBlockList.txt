@@ -86,3 +86,11 @@
 63.199.140.143 
 #12/25/2026 - Citrix.NetScaler.ADC.Gateway.startwebview.Out-of-Bounds.Read
 23.28.206.135 
+#12/27/2026 - PTZOptics.PT30X.param.Authentication.Bypass
+69.164.213.157 
+#12/27/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+20.106.235.225 
+#12/27/2026 - Zyxel.NAS.CMD.OS.Command.Injection
+45.194.92.202 
+#12/27/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
+40.124.186.184 
