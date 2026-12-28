@@ -94,3 +94,11 @@
 45.194.92.202 
 #12/27/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
 40.124.186.184 
+#12/28/2026 - MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution
+172.172.162.167 
+#12/28/2026 - Citrix.NetScaler.ADC.Gateway.startwebview.Out-of-Bounds.Read
+68.53.124.254 
+#12/28/2026 - Citrix.NetScaler.ADC.Gateway.startwebview.Out-of-Bounds.Read
+72.129.225.189 
+#12/28/2026 - Multiple.Vendors.Devices.goform.Name.Parameter.Buffer.Overflow
+149.28.251.112 
