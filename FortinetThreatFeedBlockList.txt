@@ -102,3 +102,7 @@
 72.129.225.189 
 #12/28/2026 - Multiple.Vendors.Devices.goform.Name.Parameter.Buffer.Overflow
 149.28.251.112 
+#12/29/2026 - Telerik.Web.UI.RadAsyncUpload.Handling.Arbitrary.File.Upload
+109.105.209.20 
+#12/29/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+20.65.202.175 
