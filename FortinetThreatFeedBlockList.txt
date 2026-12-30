@@ -114,3 +114,5 @@
 2.25.249.72 
 #12/30/2026 - MS.NET.Framework.CVE-2026-142748.Remote.Code.Execution
 147.93.41.136 
+#12/30/2026 - MS.NET.Framework.CVE-2026-142748.Remote.Code.Execution
+87.58.197.163 
