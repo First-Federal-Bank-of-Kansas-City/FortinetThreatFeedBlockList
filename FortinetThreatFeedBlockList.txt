@@ -120,3 +120,7 @@
 93.127.131.27 
 #12/31/2026 - PTZOptics.PT30X.param.Authentication.Bypass
 172.232.174.102 
+#12/31/2026 - MS.Exchange.Server.Autodiscover.Remote.Code.Execution
+20.65.145.193 
+#12/31/2026 - JAWS.DVR.CCTV.Shell.Unauthenticated.Command.Execution
+199.58.180.109 
