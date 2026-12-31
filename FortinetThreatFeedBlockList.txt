@@ -118,3 +118,5 @@
 87.58.197.163 
 #12/30/2026 - MS.NET.Framework.CVE-2026-142748.Remote.Code.Execution
 93.127.131.27 
+#12/31/2026 - PTZOptics.PT30X.param.Authentication.Bypass
+172.232.174.102 
